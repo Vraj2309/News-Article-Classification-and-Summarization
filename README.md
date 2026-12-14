@@ -149,7 +149,6 @@ The notebook contains the project implementation, training, evaluation and appli
 ## Authors
 
 - **Patel Vraj Shaileshbhai**
-- **Prajapati Bhargav Kamleshbhai**
 
 B.Tech. in Information and Communication Technology  
 Pandit Deendayal Energy University (PDEU), Gandhinagar
